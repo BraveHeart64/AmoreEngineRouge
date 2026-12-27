@@ -1,0 +1,25 @@
+cat << 'EOF' > .gitignore
+# Build directories
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+*.d
+
+# Editor / IDE clutter
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+EOF
