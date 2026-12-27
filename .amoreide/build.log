@@ -1,0 +1,12 @@
+AmoreIDEInternal 1.0.67 build log
+Project: /home/ryan/AmoreProjects/RogueX
+Exit code: 0
+
+BUILD SUCCEEDED (exit 0)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ryan/AmoreProjects/RogueX/build
+Consolidate compiler generated dependencies of target RogueX
+[ 50%] Building CXX object CMakeFiles/RogueX.dir/src/main.cpp.o
+[100%] Linking CXX executable RogueX
+[100%] Built target RogueX

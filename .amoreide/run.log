@@ -1,0 +1,169 @@
+RUN START | AmoreIDEInternal 1.0.67 | PID 36125 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN TERMINATED BY SIGNAL 11
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+(program produced no console output)
+RUN START | AmoreIDEInternal 1.0.67 | PID 36163 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN TERMINATED BY SIGNAL 11
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+(program produced no console output)
+RUN START | AmoreIDEInternal 1.0.67 | PID 36252 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X Error of failed request:  BadWindow (invalid Window parameter)
+  Major opcode of failed request:  1 (X_CreateWindow)
+  Resource id in failed request:  0x0
+  Serial number of failed request:  7
+  Current serial number in output stream:  10
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36331 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36367 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36402 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36434 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36499 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36535 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 36569 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN TERMINATED BY SIGNAL 11
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+(program produced no console output)
+RUN START | AmoreIDEInternal 1.0.67 | PID 36600 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 37977 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 38009 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 38040 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 38079 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39430 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39431 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39461 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39491 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39492 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39493 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39508 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 39558 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 51525 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 51526 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 51527 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 51528 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 0)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+Hello from AmoreIDEInternal!
+
+RUN START | AmoreIDEInternal 1.0.67 | PID 51614 | /home/ryan/AmoreProjects/RogueX/build/RogueX
+RUN FINISHED (exit 1)
+Executable: /home/ryan/AmoreProjects/RogueX/build/RogueX
+
+X connection to :0 broken (explicit kill or server shutdown).
+

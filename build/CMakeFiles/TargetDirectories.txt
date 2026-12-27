@@ -1,0 +1,3 @@
+/home/ryan/AmoreProjects/RogueX/build/CMakeFiles/RogueX.dir
+/home/ryan/AmoreProjects/RogueX/build/CMakeFiles/edit_cache.dir
+/home/ryan/AmoreProjects/RogueX/build/CMakeFiles/rebuild_cache.dir
